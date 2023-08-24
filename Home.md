@@ -1,5 +1,5 @@
 # Install dependencies for running .py script
-Install pyhton dependencies as you like and as it works in your environment. For example:
+Install python dependencies as you like and as it works in your environment. For example:
 
 python3 -m pip install --user requests\
 python3 -m pip install --user BeautifulSoup4\
@@ -7,7 +7,11 @@ python3 -m pip install --user tabulate\
 python3 -m pip install --user qrcode\
 python3 -m pip install --user reportlab\
 
+You can now run the python script. Make sure the .py file is executable.
+
 # Build release packages
+
+**Please note:** you don't have to build release packages to run the script! Having release packages is just a comfortable way to let other admins/users use this tool (without dealing with python dependencies).
 
 Make sure you have all the Python packages installed. Including pyinstaller.
 * `python3 -m pip install --user pyinstaller`

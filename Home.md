@@ -1,11 +1,13 @@
 # Install dependencies for running .py script
 Install python dependencies as you like and as it works in your environment. For example:
 
-python3 -m pip install --user requests\
-python3 -m pip install --user BeautifulSoup4\
-python3 -m pip install --user tabulate\
-python3 -m pip install --user qrcode\
-python3 -m pip install --user reportlab\
+    python -m pip install --user requests
+    python -m pip install --user BeautifulSoup4
+    python -m pip install --user tabulate
+    python -m pip install --user qrcode
+    python -m pip install --user reportlab
+
+python or python3 --> depending on system
 
 You can now run the python script. Make sure the .py file is executable.
 

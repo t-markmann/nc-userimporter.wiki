@@ -6,6 +6,7 @@ Install python dependencies as you like and as it works in your environment. For
     python -m pip install --user tabulate
     python -m pip install --user qrcode
     python -m pip install --user reportlab
+    python -m pip install --user lxml
 
 python or python3 --> depending on system
 

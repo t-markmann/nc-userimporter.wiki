@@ -21,10 +21,9 @@ Make sure you have all the Python packages installed. Including pyinstaller.
 * `git clone https://github.com/t-markmann/nc-userimporter.git`
 * `cd nc-userimporter`
 * build with pyinstaller
-  * Win / Linux: `pyinstaller --onefile nc-userimporter.py`
-    * or if needed with path: `C:\Users\USER\AppData\Roaming\Python\Python312\Scripts\pyinstaller.exe --onefile nc-userimporter.py`
-  * MAC: `~/Library/Python/3.7/bin/pyinstaller --onefile nc-userimporter.py`
-* Pack it up. Exclude from zip/tgz file: nc-userimporter.py
+  * Win / Linux: `pyinstaller --onefile nc-user_manager.py`
+    * or if needed with path: `C:\Users\$env:username\AppData\Local\Programs\Python\Python312\Scripts\pyinstaller.exe --onefile nc-user_manager.py`
+  * MAC: `~/Library/Python/3.7/bin/pyinstaller --onefile nc-user_manager.py`
 
 # TODO: Documentation
 
